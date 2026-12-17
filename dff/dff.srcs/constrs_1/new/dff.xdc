@@ -1,0 +1,6 @@
+set_property PACKAGE_PIN Y9 [get_ports clk]
+set_property PACKAGE_PIN P17 [get_ports reset_n]
+set_property PACKAGE_PIN N22 [get_ports led]
+set_property IOSTANDERD LVCMOS33 [get_ports clk]
+set_property IOSTANDERD LVCMOS33 [get_ports reset_n]
+set_property IOSTANDERD LVCMOS33 [get_ports led]

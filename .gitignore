@@ -1,0 +1,20 @@
+
+# Vivado 缓存和临时文件
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.gen/
+*.ip_user_files/
+
+# Vivado 日志文件
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
